@@ -15,13 +15,13 @@ Minecraft 服务器「星穹幻境 & 肥皂」的猫猫开发团队。
 
 一个爱好开Minecraft服务器的小团队，希望给成员们一个更好的体验！
 
-## 公开的项目
+## 项目
 
 ### 🏔 [Hilltop Defense](https://github.com/DreamSkySoapyWater/Minecraft-server-plugin-Hilltop-Defense)
 
 面向 Paper 1.21.4 的合作 PvE 塔防插件。守着村民和能量节点，撑过一波波越来越强劲的怪物。
 
-和常见的竞技类小游戏不同，它没有对抗队伍——输赢只看全队能不能一起熬到最后。支持多场地、部署向导、可配置侧边栏。
+支持多场地、部署向导、可配置侧边栏。
 
 [仓库](https://sqkl520.github.io/Minecraft-server-plugin-Hilltop-Defense/) · [W](https://github.com/DreamSkySoapyWater/Minecraft-server-plugin-Hilltop-Defense/releases)
 
