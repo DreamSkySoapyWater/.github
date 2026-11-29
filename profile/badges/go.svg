@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="43" height="20" role="img" aria-label="Go: 1">
+  <title>Go: 1</title>
+  <g shape-rendering="crispEdges">
+    <rect width="26" height="20" fill="#555"/>
+    <rect x="26" width="17" height="20" fill="#00ADD8"/>
+  </g>
+  
+  <g font-family="Verdana,'DejaVu Sans',Geneva,sans-serif" font-size="11" text-anchor="middle">
+    <text x="13.00" y="15" fill="#010101" fill-opacity=".35">Go</text>
+    <text x="13.00" y="14" fill="#fff">Go</text>
+    <text x="34.5" y="15" fill="#010101" fill-opacity=".35">1</text>
+    <text x="34.5" y="14" fill="#fff">1</text>
+  </g>
+</svg>

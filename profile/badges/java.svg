@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="60" height="20" role="img" aria-label="Java: 21">
+  <title>Java: 21</title>
+  <g shape-rendering="crispEdges">
+    <rect width="36" height="20" fill="#555"/>
+    <rect x="36" width="24" height="20" fill="#ED8B00"/>
+  </g>
+  
+  <g font-family="Verdana,'DejaVu Sans',Geneva,sans-serif" font-size="11" text-anchor="middle">
+    <text x="18.00" y="15" fill="#010101" fill-opacity=".35">Java</text>
+    <text x="18.00" y="14" fill="#fff">Java</text>
+    <text x="48" y="15" fill="#010101" fill-opacity=".35">21</text>
+    <text x="48" y="14" fill="#fff">21</text>
+  </g>
+</svg>
