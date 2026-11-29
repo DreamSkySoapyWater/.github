@@ -41,12 +41,14 @@ Go 标准库实现，零第三方依赖，空闲时内存占用 5–7 MB。用�
 | **happy** | 服务器运维与开发 · [GitHub](https://github.com/happy66dev) |
 | **南棠溪** | — · [GitHub](https://github.com/nan-tang-xi-xi-owo) |
 
-## 服务器
+## 找到我们
 
 星穹幻境 & 肥皂从 2024 年开始运行，2025 年 7 月起由 sqcola 和 happy 共同运营。
 
 <p>
   <a href="https://qm.qq.com/q/1045672363"><img src="badges/qq-group.svg" alt="QQ群"></a>
+  <a href="https://discord.gg/W5WPaVC3K"><img src="badges/discord.svg" alt="Discord"></a>
+  <a href="https://www.facebook.com/groups/dreamskysoapywatermc"><img src="badges/facebook.svg" alt="Facebook"></a>
 </p>
 
 ---
