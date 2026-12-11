@@ -23,13 +23,13 @@ Minecraft 服务器「星穹幻境 & 肥皂」的猫猫开发团队。
 
 支持多场地、部署向导、可配置侧边栏。
 
-[仓库](https://sqkl520.github.io/Minecraft-server-plugin-Hilltop-Defense/) · [W](https://github.com/DreamSkySoapyWater/Minecraft-server-plugin-Hilltop-Defense/releases)
+[仓库](https://sqkl520.github.io/Minecraft-server-plugin-Hilltop-Defense/)
 
 ### 🎨 [SkinSprite](https://github.com/DreamSkySoapyWater/skinsprite)
 
-把 Minecraft 皮肤 PNG 转成小尺寸 2D 像素小人的自托管 HTTP 服务。
+把 Minecraft 皮肤 PNG 转成小尺寸 2D 像素小人的自托管 HTTP 服务
 
-Go 标准库实现，零第三方依赖，空闲时内存占用 5–7 MB。用于替代闭源的 sss.1m3.jp，clean-room 实现，四种非 standing 姿态已做到逐像素一致。
+Go 标准库实现，零第三方依赖，空闲时内存占用 5–7 MB。用于替代闭源的 sss.1m3.jp，clean-room 实现，四种非 standing 姿态已做到逐像素一致
 
 ## 关于我们
 
@@ -41,7 +41,7 @@ Go 标准库实现，零第三方依赖，空闲时内存占用 5–7 MB。用�
 
 ## 联系加入我们
 
-星穹幻境 & 肥皂从 2024 年开始运行，2025 年 7 月起由 sqcola 和 happy 共同运营。
+星穹幻境 & 肥皂从 2024 年开始运行，2025 年 7 月起由 sqcola 和 happy 共同运营~
 
 <p>
   <a href="https://qm.qq.com/q/1045672363"><img src="badges/qq-group.svg" alt="QQ群"></a>
