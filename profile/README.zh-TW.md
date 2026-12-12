@@ -46,9 +46,9 @@ Minecraft 伺服器「星穹幻境 & 肥皂」的貓貓開發團隊。
 星穹幻境 & 肥皂從 2024 年開始營運，2025 年 7 月起由 sqcola 和 happy 共同營運~
 
 <p>
-  <a href="https://qm.qq.com/q/1045672363"><img src="badges/qq-group.svg" alt="QQ群"></a>
-  <a href="https://discord.gg/W5WPaVC3K"><img src="badges/discord.svg" alt="Discord"></a>
-  <a href="https://www.facebook.com/groups/dreamskysoapywatermc"><img src="badges/facebook.svg" alt="Facebook"></a>
+  <a href="https://qm.qq.com/q/1045672363"><img src="badges/qq-group-zh-tw.svg" alt="QQ群"></a>
+  <a href="https://discord.gg/W5WPaVC3K"><img src="badges/discord-zh-tw.svg" alt="Discord"></a>
+  <a href="https://www.facebook.com/groups/dreamskysoapywatermc"><img src="badges/facebook-zh-tw.svg" alt="Facebook"></a>
 </p>
 
 ---

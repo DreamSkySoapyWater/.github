@@ -46,9 +46,9 @@ Built with the Go standard library, zero third-party dependencies, 5–7 MB idle
 Dream Sky & Soap has been running since 2024. Since July 2025 it's been co-run by sqcola and happy~
 
 <p>
-  <a href="https://qm.qq.com/q/1045672363"><img src="badges/qq-group.svg" alt="QQ group"></a>
-  <a href="https://discord.gg/W5WPaVC3K"><img src="badges/discord.svg" alt="Discord"></a>
-  <a href="https://www.facebook.com/groups/dreamskysoapywatermc"><img src="badges/facebook.svg" alt="Facebook"></a>
+  <a href="https://qm.qq.com/q/1045672363"><img src="badges/qq-group-en.svg" alt="QQ group"></a>
+  <a href="https://discord.gg/W5WPaVC3K"><img src="badges/discord-en.svg" alt="Discord"></a>
+  <a href="https://www.facebook.com/groups/dreamskysoapywatermc"><img src="badges/facebook-en.svg" alt="Facebook"></a>
 </p>
 
 ---
