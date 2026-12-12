@@ -2,7 +2,7 @@
 
 Minecraft 伺服器「星穹幻境 & 肥皂」的貓貓開發團隊。
 
-<sub><a href="README.zh-CN.md">简体中文</a> · <b>繁體中文</b> · <a href="README.md">English</a></sub>
+<sub><a href="README.zh-CN.md">简体中文</a> · <b>繁體中文</b> · <a href="README.ja.md">日本語</a> · <a href="README.md">English</a></sub>
 
 <p>
   <img src="badges/repos.svg" alt="Public repos">

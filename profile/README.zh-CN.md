@@ -2,7 +2,7 @@
 
 Minecraft 服务器「星穹幻境 & 肥皂」的猫猫开发团队。
 
-<sub><b>简体中文</b> · <a href="README.zh-TW.md">繁體中文</a> · <a href="README.md">English</a></sub>
+<sub><b>简体中文</b> · <a href="README.zh-TW.md">繁體中文</a> · <a href="README.ja.md">日本語</a> · <a href="README.md">English</a></sub>
 
 <p>
   <img src="badges/repos.svg" alt="Public repos">
